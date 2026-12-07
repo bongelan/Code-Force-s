@@ -1,0 +1,5 @@
+d = list(map(int,input().split()))
+d.sort()
+x= abs(d[0]-d[1])
+y = abs(d[1]-d[2])
+print(x+y)
