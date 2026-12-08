@@ -3,18 +3,16 @@ t = int(input())
 for i in range(t):
     n = int(input())
     m = list(map(int, input().split()))
-
-    b = m.count(1)
-    c = m.count(2)
-
-    total = b + 2 * c
-
-    if total % 2 != 0:
-        print("NO")
-    else:
-        half = total // 2
-
-        if half % 2 == 0 or b > 0:
+a=m.count(2)
+b=m.count(1)
+odd = b%2
+if odd%2!=0:
+    print("NO")
+if odd%2==0:
+    if odd==0:
+        if a%2==0:
             print("YES")
         else:
-            print("NO")
+               print("NO")
+    else:
+         print("YES")
