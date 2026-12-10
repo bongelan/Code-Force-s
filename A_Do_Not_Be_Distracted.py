@@ -1,13 +1,21 @@
 t = int(input())
-c=0
-l=[]
-for i in range(t):
+
+for _ in range(t):
     n = int(input())
     s = input()
-    
-    for i in s:
-        l.append(i)
-        if len(l)>n:
-            continue
-    print(l)
-    
+
+    seen = set()
+    valid = True
+
+    for i in range(n):
+        if s[i] in seen:
+            valid = False
+            break
+
+        if i < n - 1 and s[i] != s[i + 1]:
+            seen.add(s[i])
+
+    if valid:
+        print("YES")
+    else:
+        print("NO")
