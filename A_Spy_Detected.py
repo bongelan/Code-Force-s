@@ -1,17 +1,20 @@
 t= int(input())
+dic={}
+m=0
 for i in range(t):
     n = int(input())
     l=list(map(int,input().split()))
-    ls=sorted(l)
-    m=ls[0]
+    for  i in l:
+        if i not in dic:
+            dic[i]=1
+        else:
+            dic[i]+=1
+    for i in dic:
+        if dic[i]==1:
+            m=i
+    print(l.index(m)+1)
+
     
-    v=ls[-1]
-    ans1=l.count(m)
-    ans2=l.count(v)
-    if ans1==1:
-        print((l.index(m))+1)
-    else:
-        print((l.index(v))+1)
 
 
     
