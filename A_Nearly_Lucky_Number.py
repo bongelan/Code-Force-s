@@ -1,0 +1,10 @@
+n  = int(input())
+s=set(str(n))
+c=0
+for i in s:
+    if i=='4' or i=='7':
+        c+=1
+if c== len(s):
+    print("YES")
+else:
+    print("NO")
