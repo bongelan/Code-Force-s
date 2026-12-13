@@ -6,7 +6,7 @@ c=-2
 for i in range(n):
     if x[i]+z[i]+y[i]==0:
         c+=1
-if c>0:
+if c==1:
     print("YES")
 else:
     print("NO")
