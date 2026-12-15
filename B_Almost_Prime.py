@@ -1,22 +1,25 @@
+def is_prime(n):
+    if n < 2:
+        return False
+
+    for i in range(2, int(n**0.5) + 1):
+        if n % i == 0:
+            return False
+
+    return True
+
+
 n = int(input())
-count = 0
+c = 0
 
-for i in range(1, n + 1):
-    factors = 0
+for num in range(2, n + 1):
+    count = 0
 
-    for j in range(2, i + 1):
-        if i % j == 0:
-            is_prime = True
+    for i in range(2, num + 1):
+        if num % i == 0 and is_prime(i):
+            count += 1
 
-            for k in range(2, int(j ** 0.5) + 1):
-                if j % k == 0:
-                    is_prime = False
-                    break
+    if count == 2:
+        c += 1
 
-            if is_prime:
-                factors += 1
-
-    if factors == 2:
-        count += 1
-
-print(count)
+print(c)
