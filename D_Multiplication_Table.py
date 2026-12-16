@@ -1,15 +1,8 @@
 n, x = map(int, input().split())
-c = 0
-
-matrix = []
-
-for i in range(n):
-    row = list(map(int, input().split()))
-    matrix.append(row)
-
-for i in range(n):
-    for j in range(n):
-        if matrix[i][j] == x:
-            c += 1
-
-print(c)
+count =0
+for i in range(1,n+1):
+    if i>x:
+        break
+    if x%i==0:
+        count +=1
+print(count)
