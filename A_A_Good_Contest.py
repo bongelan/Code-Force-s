@@ -9,6 +9,7 @@ for i in range(n):
     else:
         l.append('no')
 c=0
+
 for i in l:
     if i=="yes":
         c+=1
