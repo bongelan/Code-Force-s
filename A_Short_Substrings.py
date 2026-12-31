@@ -1,19 +1,10 @@
-t = int(input())
+t=int(input())
 for i in range(t):
-    s= input()
-    l=[]
-    m=[]
-    for i in range((len(s))):
-        l.append(s[i])
-        
-    for i in range(len(l)):
-        if i%2!=0:
-            m.append(l[i])
-        else:
-            if i==0:
-                m.append(l[i])
-            else:
-                continue
-    print("".join(m))
-
-
+    s=input()
+    b=[]
+    
+    for i in range(len(s)):
+        if i%2==0:
+            b.append(s[i])
+    ans=b.append(s[-1])
+    print("".join(b))
